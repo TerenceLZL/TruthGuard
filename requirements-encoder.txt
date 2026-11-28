@@ -1,0 +1,3 @@
+# Keep the provisioned Ascend PyTorch / torch_npu installation unchanged.
+transformers==5.5.4
+huggingface-hub>=0.23
